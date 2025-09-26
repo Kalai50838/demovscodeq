@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebTech Practice</title>
+ <link rel="stylesheet" href="/CSS/landing.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">WebTech Practice</div>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="included.html">Services</a>
+      <a href="#">Pricing</a>
+      <button class="theme-toggle" onclick="toggleTheme()">
+        <span id="theme-icon">☀️</span> Theme
+      </button>
+      <a href="index.html" class="btn btn-outline">Log In</a>
+      <a href="create.html" class="btn btn-primary">Sign Up</a>
+    </div>
+  </nav>
+
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Launch your Web Tech practice site in minutes</h1>
+      <p>A clean, modern starter template with Login, Signup, Dashboard, Profile and Logout pages using only HTML, CSS and JavaScript. Perfect for learning and practicing web development fundamentals.</p>
+      <div class="cta">
+        <a href="create.html" class="btn btn-primary">Get Started</a>
+        <a href="#" class="btn btn-outline">Watch Demo</a>
+      </div>
+    </div>
+    <div class="feature-card">
+      <div class="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <h3>Practice-First Design</h3>
+            <p>Easily customizable components, clean structure, responsive layout, and modern style.</p>
+          </div>
+          <div class="carousel-item">
+            <h3>Responsive Layout</h3>
+            <p>Seamlessly adapts to desktops, tablets, and smartphones without extra coding.</p>
+          </div>
+          <div class="carousel-item">
+            <h3>Beginner Friendly</h3>
+            <p>No frameworks required. Simple HTML, CSS, and JavaScript to get you started fast.</p>
+          </div>
+        </div>
+        <button class="carousel-arrow left" onclick="prevSlide()">&#10094;</button>
+        <button class="carousel-arrow right" onclick="nextSlide()">&#10095;</button>
+        <div class="carousel-dots">
+          <div class="dot active" onclick="goToSlide(0)"></div>
+          <div class="dot" onclick="goToSlide(1)"></div>
+          <div class="dot" onclick="goToSlide(2)"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="about">
+    <h2>About This Project</h2>
+    <p>
+      This comprehensive template is designed for students and developers to practice modern web fundamentals: semantic HTML, responsive CSS, and functional JavaScript. It’s clean, lightweight, and beginner-friendly — without any frameworks or complex installations.
+    </p>
+  </section>
+
+  <script src="/JAVASCRIPT/landing.js">
+
+  </script>
+</body>
+</html>

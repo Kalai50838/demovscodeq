@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebTech Practice • Profile Settings</title>
+<link rel="stylesheet" href="/CSS/userProfile.css">
+</head>
+<body class="dark">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div>
+      <div class="profile">
+        <div class="avatar">DU</div>
+        <div class="profile-details">
+          <div><strong>Demo User</strong></div>
+          <div style="font-size: 0.75rem; color: var(--text-muted);">demo@webtech.practice</div>
+        </div>
+      </div>
+
+    <div class="nav-section">
+  <div class="nav-title">Dashboard</div>
+  <div class="nav-item" onclick="window.location.href='userDemo.html'">🏠 Overview</div>
+  <div class="nav-item active" onclick="window.location.href='userProfile.html'">👤 Profile Settings</div>
+  <div class="nav-item" onclick="window.location.href='userSecurity.html'">🔒 Security</div>
+  <div class="nav-item" onclick="window.location.href='userNotification.html'">🔔 Notifications</div>
+</div>
+
+<div class="nav-section">
+  <div class="nav-title">Quick Actions</div>
+  <div class="nav-item" onclick="window.location.href='helpSupport.html'">💬 Help & Support</div>
+</div>
+
+<div class="nav-section">
+  <div class="nav-title">Account</div>
+  <div class="nav-item" onclick="window.location.href='index.html'">🚪 Sign Out</div>
+</div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <div class="header">
+      <div class="logo">WebTech Practice • Dashboard</div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌓 Theme</button>
+    </div>
+
+    <div class="dashboard-card">
+      <h2>Profile Settings</h2>
+      <p>Update your personal details and account information below.</p>
+
+      <!-- Personal Info Section -->
+      <div class="section-title">👤 Personal Information</div>
+
+      <!-- Row 1 -->
+      <div class="form-row">
+        <div>
+          <label>Full Name</label>
+          <input class="input" type="text" value="Demo User" />
+        </div>
+        <div>
+          <label>Date of Birth</label>
+          <input class="input" type="date" />
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="form-row">
+        <div>
+          <label>Email Address</label>
+          <input class="input" type="email" value="demo@webtech.practice" />
+        </div>
+        <div>
+          <label>Phone Number</label>
+          <input class="input" type="tel" value="+91 98765 43210" />
+        </div>
+      </div>
+
+      <!-- Address Info Section -->
+      <div class="section-title">📍 Address Information</div>
+
+      <!-- Row 3 (Street Address full width with icon) -->
+      <div class="form-row">
+        <div style="grid-column: 1 / -1;">
+          <label>Street Address</label>
+          <textarea class="input" placeholder="Enter your complete address"></textarea>
+        </div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="form-row">
+        <div>
+          <label>City</label>
+          <input class="input" type="text" value="Ranchi" />
+        </div>
+        <div>
+          <label>PIN Code</label>
+          <input class="input" type="text" value="834001" />
+        </div>
+      </div>
+
+      <!-- Row 5 -->
+      <div class="form-row">
+        <div>
+          <label>Country</label>
+          <input class="input" type="text" value="India" />
+        </div>
+        <div>
+          <label>GitHub Profile</label>
+          <input class="input" type="url" value="https://github.com/username" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn cancel">Cancel</button>
+        <button class="btn save">Save Changes</button>
+      </div>
+    </div>
+  </main>
+
+ <script src="/JAVASCRIPT/userProfile.js"></script>
+</body>
+</html>

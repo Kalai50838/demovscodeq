@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebTech Practice Dashboard</title>
+ <link rel="stylesheet" href="/CSS/userNotification.css">
+</head>
+<body class="dark">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div>
+      <div class="profile">
+        <div class="avatar">DU</div>
+        <div class="profile-details">
+          <div><strong>Demo User</strong></div>
+          <div style="font-size: 0.75rem; color: var(--text-muted);">demo@webtech.practice</div>
+        </div>
+      </div>
+
+     <div class="nav-section">
+  <div class="nav-title">Dashboard</div>
+  <div class="nav-item" onclick="window.location.href='userDemo.html'">🏠 Overview</div>
+  <div class="nav-item" onclick="window.location.href='userProfile.html'">👤 Profile Settings</div>
+  <div class="nav-item" onclick="window.location.href='userSecurity.html'">🔒 Security</div>
+  <div class="nav-item active" onclick="window.location.href='userNotification.html'">🔔 Notifications</div>
+</div>
+
+<div class="nav-section">
+  <div class="nav-title">Quick Actions</div>
+  <div class="nav-item" onclick="window.location.href='helpSupport.html'">💬 Help & Support</div>
+</div>
+
+<div class="nav-section">
+  <div class="nav-title">Account</div>
+  <div class="nav-item" onclick="window.location.href='index.html'">🚪 Sign Out</div>
+</div>
+
+  </aside>
+
+
+  <main class="main">
+    <div class="header">
+      <div class="logo">WebTech Practice • Dashboard</div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌓 Theme</button>
+    </div>
+
+    <div class="card">
+      <h2>Notifications</h2>
+      <div class="preferences">
+        <div class="pref-box">
+          <h3>🔔 Notification Preferences</h3>
+          <p>Manage how and when you receive notifications about your account activity.</p>
+          <p><strong>Email Notifications</strong></p>
+          <div class="enable">✔ Enable email notifications</div>
+        </div>
+        <div class="pref-box">
+          <h3>🔒 Security Alerts</h3>
+          <p>Get notified about security changes</p>
+          <div class="enable">✔ Enable security alerts</div>
+        </div>
+      </div>
+    </div>
+
+ 
+    <div class="card">
+      <h2>Recent Activity</h2>
+      <div class="activity-box">
+        ✅
+        <div>
+          <h4>Profile Updated</h4>
+          <p>Your profile information was successfully updated</p>
+          <span>Today</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/JAVASCRIPT/userNotification.js">
+    
+  </script>
+</body>
+</html>

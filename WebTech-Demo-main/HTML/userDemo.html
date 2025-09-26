@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebTech Practice Dashboard</title>
+<link rel="stylesheet" href="/CSS/userDemo.css">
+</head>
+<body class="dark">
+
+
+  <aside class="sidebar">
+    <div>
+      <div class="profile">
+        <div class="avatar">DU</div>
+        <div class="profile-details">
+          <div><strong>Demo User</strong></div>
+          <div style="font-size: 0.75rem; color: var(--text-muted);">demo@webtech.practice</div>
+        </div>
+      </div>
+
+    <div class="nav-section">
+  <div class="nav-title">Dashboard</div>
+  <div class="nav-item active" onclick="window.location.href='userDemo.html'">🏠 Overview</div>
+  <div class="nav-item" onclick="window.location.href='userProfile.html'">👤 Profile Settings</div>
+  <div class="nav-item" onclick="window.location.href='userSecurity.html'">🔒 Security</div>
+  <div class="nav-item" onclick="window.location.href='userNotification.html'">🔔 Notifications</div>
+</div>
+
+<div class="nav-section">
+  <div class="nav-title">Quick Actions</div>
+  <div class="nav-item" onclick="window.location.href='helpSupport.html'">💬 Help & Support</div>
+</div>
+
+<div class="nav-section">
+  <div class="nav-title">Account</div>
+  <div class="nav-item" onclick="window.location.href='index.html'">🚪 Sign Out</div>
+</div>
+
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <div class="header">
+      <div class="logo">WebTech Practice • Dashboard</div>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌓 Theme</button>
+    </div>
+
+    <div class="dashboard-card">
+      <h2>Welcome back, Demo User 👋</h2>
+      <p>Manage your profile settings and account preferences. Your data is securely stored in your browser's localStorage.</p>
+
+      <div class="grid">
+        <div class="stat-card">
+          🎨
+          <h4>Theme</h4>
+          <p>Dark/Light mode persisted across all pages</p>
+          <div class="progress-bar"><div class="progress" style="width: 100%;"></div></div>
+        </div>
+        <div class="stat-card">
+          🔐
+          <h4>Authentication</h4>
+          <p>Secure session stored in browser storage</p>
+          <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+        </div>
+        <div class="stat-card">
+          📝
+          <h4>Profile</h4>
+          <p>20% profile completed (1/5 fields)</p>
+          <div class="progress-bar"><div class="progress" style="width: 20%;"></div></div>
+        </div>
+        <div class="stat-card">
+          🛡️
+          <h4>Security</h4>
+          <p>Password protection and account security</p>
+          <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+        </div>
+      </div>
+
+      <div class="quick-actions">
+        <h3>Quick Actions</h3>
+        <div class="action-buttons">
+          <div class="action-btn">
+            ✏️ <span>Edit Profile</span>
+            <p>Update your personal information</p>
+          </div>
+          <div class="action-btn">
+            🔐 <span>Change Password</span>
+            <p>Update your account security</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/JAVASCRIPT/userDemo.js">
+    
+  </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create Account | WebTech Practice</title>
+ <link rel="stylesheet" href="/CSS/create.css">
+</head>
+<body class="dark"> <!-- default dark mode -->
+
+  <div class="signup-container">
+    <h2>Create your account <span class="emoji">✨</span></h2>
+    <p>Sign up to access the practice dashboard.</p>
+
+    <div class="demo-note">
+      This is a demo signup—data stays in your browser.
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="firstName">First name</label>
+        <input type="text" id="firstName" placeholder="Ada" />
+      </div>
+      <div class="form-group">
+        <label for="lastName">Last name</label>
+        <input type="text" id="lastName" placeholder="Lovelace" />
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" />
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="••••••" />
+      </div>
+      <div class="form-group">
+        <label for="confirmPassword">Confirm password</label>
+        <input type="password" id="confirmPassword" placeholder="••••••" />
+      </div>
+    </div>
+
+    <div class="password-note">
+      Use at least 8 characters, with letters & numbers.
+    </div>
+
+    <div class="terms">
+      <label><input type="checkbox" id="agree" /> I agree to the <a href="#">Terms</a></label>
+    </div>
+
+    <button class="create-btn" onclick="window.location.href='index.html'">Create Account</button>
+
+    <div class="bottom-actions">
+      <a href="index.html">Already have an account? Sign in</a>
+      <button>🧪 Seed Demo Users</button>
+    </div>
+  </div>
+
+  <div class="bottom-buttons">
+    <button onclick="toggleTheme()">🎨 Theme</button>
+    <button>💡 Tips</button>
+  </div>
+
+  <script src="/JAVASCRIPT/create.js">
+  
+  </script>
+
+</body>
+</html>
